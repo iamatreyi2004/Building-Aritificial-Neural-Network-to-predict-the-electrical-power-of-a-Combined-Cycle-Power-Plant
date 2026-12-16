@@ -10,6 +10,8 @@
 ## 2. Methodology
 
 * The four predictor variables were **standardized using StandardScaler**.
+* Multicollinearity is detected using correlation matrix among predictor variables**.
+* Lasso and Elastic Net regression are performed for variable selection**.
 * The dataset was divided into **training and testing sets in an 80:20 ratio**.
 * The following models were developed:
 
@@ -33,11 +35,11 @@ The obtained R² values were approximately:
 
 | Model                      |                           R² |
 | -------------------------- | ---------------------------: |
-| Multiple Linear Regression |                    **94.54%** |
-| Polynomial Regression      |                    **94.58%**|
-| Regression Tree            |                   **93.51%** |
-| XGBoost Regression         |                    **94.6%** |
-| Feed-Forward ANN           |                    **93.9%** |
+| Multiple Linear Regression |                   **93.19%** |
+| Polynomial Regression      |                    **94.10%**|
+| Regression Tree            |                   **93.39%** |
+| XGBoost Regression         |                   **94.28%** |
+| Feed-Forward ANN           |                   **93.77%** |
 
 The models produced **very similar R² values**, indicating that all models were able to explain a large proportion of the variation in electrical power output.
 
@@ -50,6 +52,8 @@ XGBoost achieved the highest R² of approximately **94.6%**, but the improvement
 The ANN achieved an R² of approximately **93.9%**, showing good predictive ability but no substantial improvement over the simpler models.
 
 ## 4. Conclusion
+
+No severe multicollinearity is present in the model.
 
 The comparison shows that **all the models achieved high and relatively similar predictive performance**.
 
