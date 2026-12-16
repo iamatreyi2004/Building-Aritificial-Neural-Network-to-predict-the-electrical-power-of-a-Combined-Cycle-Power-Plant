@@ -35,21 +35,21 @@ The obtained R² values were approximately:
 
 | Model                      |                           R² |
 | -------------------------- | ---------------------------: |
-| Multiple Linear Regression |                   **93.19%** |
-| Polynomial Regression      |                    **94.10%**|
-| Regression Tree            |                   **93.39%** |
-| XGBoost Regression         |                   **94.28%** |
-| Feed-Forward ANN           |                   **93.77%** |
+| Multiple Linear Regression |                   **93.25%** |
+| Polynomial Regression      |                    **94.43%**|
+| Regression Tree            |                   **93.79%** |
+| XGBoost Regression         |                   **95.28%** |
+| Feed-Forward ANN           |                   **90.23%** |
 
 The models produced **very similar R² values**, indicating that all models were able to explain a large proportion of the variation in electrical power output.
 
-Multiple Linear Regression explained approximately **94.5% of the variation** in PE using AT, V, AP, and RH.
+Multiple Linear Regression explained approximately **93.25% of the variation** in PE using AT, V, AP, and RH.
 
 Polynomial Regression did not produce a substantial improvement over Multiple Linear Regression, suggesting that the additional polynomial terms did not contribute much additional explanatory power.
 
-XGBoost achieved the highest R² of approximately **94.6%**, but the improvement over Multiple Linear Regression was very small.
+XGBoost achieved the highest R² of approximately **95.28%**, but the improvement over Multiple Linear Regression was very small.
 
-The ANN achieved an R² of approximately **93.9%**, showing good predictive ability but no substantial improvement over the simpler models.
+The ANN achieved an R² of approximately **90.23%**, showing good predictive ability but no substantial improvement over the simpler models.
 
 ## 4. Conclusion
 
